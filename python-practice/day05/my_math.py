@@ -1,0 +1,10 @@
+def add(a, b):
+    return a + b
+
+
+def square(x):
+    return x * x
+
+
+if __name__ == "__main__":
+    print("testing my_math:", add(2, 3), square(4))
