@@ -3,15 +3,11 @@
 
 
 
-secret = 7
+try:
+    print("A")
+    number = int("hello")
+    print("B")
+except ValueError:
+    print("C")
 
-while True:
-    guess = int(input("Guess: "))
-
-    if guess == secret:
-        print("Correct!")
-        break
-    elif guess < secret:
-        print("Too low")
-    else:
-        print("Too high")
+print("D")
