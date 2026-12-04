@@ -26,7 +26,7 @@ def add_task(tasks, title):
 
 def list_tasks(tasks):
     if not tasks:
-        print("No tasks yet")
+        print("No tasks")
         return
     for t in tasks:
         mark = "x" if t["done"] else " "
